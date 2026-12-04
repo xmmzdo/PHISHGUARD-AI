@@ -33,3 +33,14 @@ Thumbs.db
 
 # Logs
 *.log
+# PHISHGUARD AI - Dataset files
+ml-engine/datasets/raw/
+ml-engine/datasets/processed/
+ml-engine/datasets/archive/
+phishing-email-dataset.zip
+
+# PHISHGUARD AI - Generated ML models
+ml-engine/models/
+
+# Temporary files
+/python
